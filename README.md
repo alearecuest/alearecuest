@@ -49,8 +49,51 @@ I thrive at the intersection of *Leadership, Science, and High-Level Engineering
 - Open to roles and collaborations in AI/Data Engineering, Full-Stack, and Technical Project Management (remote or Colombia/Uruguay).
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,ts,nodejs,react,angular,postgres,mongodb,docker,githubactions&perline=12" alt="Skill Icons" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,ts,nodejs,react,angular,postgres,mongodb,docker,aws,githubactions&perline=13" alt="Skill Icons" />
 </p>
+
+---
+
+### ML / Data Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+---
+
+### Backend / APIs / Cloud & DevOps
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+### Technologies & Tools (Full-Stack)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
 ---
 
@@ -172,20 +215,6 @@ I thrive at the intersection of *Leadership, Science, and High-Level Engineering
 - Power BI Data Analysis — *Santander Open Academy* (2026)
 - Programming Fundamentals & Micro:Bit — *Ceibal* (2024)
 - Robotics & Computational Thinking — *Faculty of Engineering (UdelaR)* (2016)
-
-</details>
-
-<details>
-<summary>Full Stack & ML Badges (Click to expand)</summary>
-
-**ML / Data Stack**
-Python | NumPy | Pandas | scikit-learn | Jupyter | Google Colab | PyTorch | Matplotlib | Seaborn | Plotly | MLflow | Hugging Face | LangGraph
-
-**Backend / APIs / DevOps**
-FastAPI | Fastify | GitHub Actions | Swagger | Docker
-
-**Full-Stack & Tools**
-JavaScript | TypeScript | Node.js | React | Vite | Angular | Flask | PostgreSQL | MongoDB | MATLAB | Git | GitLab
 
 </details>
 
