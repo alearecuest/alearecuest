@@ -19,9 +19,6 @@
   <a href="mailto:aarevalo@fcien.edu.uy">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://github.com/alearecuest" target="_blank">
-    <img src="https://hits.sh/github/alearecuest/alearecuest.svg?style=for-the-badge&label=Profile%20Views&color=blueviolet&logo=github" alt="Profile Views"/>
-  </a>
 </p>
 
 ---
