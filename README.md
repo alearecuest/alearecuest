@@ -2,9 +2,8 @@
   <img src="https://raw.githubusercontent.com/alearecuest/alearecuest/main/logo.png" width="100%" alt="Alejandro Arevalo Banner"/>
 </p>
 
-# Hi, I'm Alejandro Arévalo
-
-## Technical Project Manager | Full-Stack Developer
+# Alejandro Arévalo
+**Software, AI & Data Engineer | Technical Project Manager** | Montevideo, Uruguay (Open to Remote & Relocation to Barranquilla, CO)
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alearecuest&theme=tokyonight" alt="Profile Details"/>
@@ -24,9 +23,6 @@
   <a href="mailto:aarevalo@fcien.edu.uy">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://rxresu.me/alearecuest/alejandro-arevalo" target="_blank">
-    <img src="https://img.shields.io/badge/CV-1A73E8?style=for-the-badge&logo=semanticweb&logoColor=white" alt="Curriculum Vitae"/>
-  </a>
   <a href="https://github.com/alearecuest" target="_blank">
     <img src="https://hits.sh/github.com/alearecuest/alearecuest.svg?style=for-the-badge&label=Profile%20Views&color=blueviolet&logo=github" alt="Profile Views"/>
   </a>
@@ -35,11 +31,11 @@
 ---
 
 ### Highlights
-- **14+ years** leading multidisciplinary teams and delivering software products in ***scientific and technical environments***.
-- **NASA Space Apps National Excellence Award (2025)** — Recognized for outstanding innovation in space-tech.
-- **AI Engineering Fellow @Anyone AI** — Specializing in ***Agentic AI*** (*LangGraph*) and production-grade architectures.
-- **AIT Optical Engineering @Satellogic** (6 months) — Hands-on experience in satellite optical payload assembly, integration & testing, with GitLab-based engineering workflows.
-- Building at the intersection of ***AI + HealthTech + Science*** (Biotech/Bioinformatics background).
+- **14+ years** leading multidisciplinary teams and delivering technical/scientific work.
+- **NASA Space Apps (2025)** — National Recognition of Excellence (Top 16/80) for a Python/React asteroid simulator.
+- **AI Engineering Fellow @Anyone AI (2026)** — RAG pipelines, LLM orchestration, and production architectures.
+- **AIT Optics Engineer @Satellogic (Mar–Sep 2026)** — Python test/validation automation, GitLab/Colab workflows, and Jira traceability.
+- **AntiMicrobios (2026)** — 3rd place at ForoBiotech Hackathon; portable bacterial/AMR diagnostic software & hardware.
 
 ---
 
@@ -56,8 +52,8 @@ I am focused on building ***AI-powered solutions*** that solve real-world proble
 ---
 
 ### Now / Focus
-- Building **AI-driven products** (HealthTech) and strengthening **MLOps** practices
-- Open to projects/opportunities at the intersection of **AI + Biotechnology/Bioinformatics** and **Space/Science-Tech**
+- Building AI-driven products (HealthTech / **Glucodose** & **AntiMicrobios**) and strengthening MLOps practices.
+- Open to roles and collaborations in AI/Data Engineering, Full-Stack, and Technical Project Management (remote or Colombia/Uruguay).
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,ts,nodejs,react,angular,postgres,mongodb,docker,githubactions&perline=12" alt="Skill Icons" />
@@ -186,19 +182,20 @@ I am focused on building ***AI-powered solutions*** that solve real-world proble
 
 ---
 
-### Education
+### Education & Credentials
+- **Machine Learning & AI Engineering Specialization** — Anyone AI (Graduated Aug 2026)
+- **Foundations in Computer Science** — Holberton School Uruguay (Graduated 2025)
+- **UdelaR (Facultad de Ciencias)** — B.Sc. coursework in Physics & Astronomy (3/4 yrs) & Biotechnology (5 semesters)
+- **AWS Fundamentals Bootcamp** — Código Facilito (100% pass, 2026)
 
-**Machine Learning & AI Development** — Anyone AI | Graduated in 2026  
-> Advanced training focusing on Machine Learning models, Data Science, and the integration of Artificial Intelligence into scalable applications.
+<details>
+<summary>Additional Certifications (Santander Open Academy, Desafío Latam, INEFOP, Ceibal)</summary>
 
-**Full-Stack Software Engineering** — Holberton School | Graduated in 2025  
-> Intensive, project-based engineering program. Core focus on Low-Level Algorithms, System Architecture, High-Level Programming, and modern web frameworks. 
+- Master AI with Gemini | Power BI Data Analysis | Project Management & Agile Fundamentals (2026)
+- Building Your First AI Agent | Building Digital Products with AI (Desafío Latam, 2026)
+- AI for Productivity - Advanced (INEFOP, 2025) | Programming Fundamentals (Ceibal, 2024)
 
-**Biotechnology (Academic Background)** — Universidad de la República  
-> Solid scientific foundation with a focus on Bioinformatics and Computational Biology. This analytical background enables me to deeply understand and build specialized software for HealthTech and scientific research.
-
-**Physics & Astronomy (Undergraduate Coursework)** — Universidad de la República (Facultad de Ciencias)  
-> Advanced studies in physical sciences, orbital mechanics, and observational astronomy. This academic foundation underpins my 14+ years of experience as a Physics educator and directly supports my current technical work in Space-Tech, AIT Optics, and scientific software engineering.
+</details>
 
 ---
 
